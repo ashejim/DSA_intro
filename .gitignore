@@ -1,0 +1,7 @@
+.venv/
+_build/
+__pycache__/
+*.aux
+*.log
+*.out
+book/

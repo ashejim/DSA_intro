@@ -1,0 +1,58 @@
+# Jupyter Book 2 (MyST). Build: uv run jupyter book build --html
+version: 1
+project:
+  title: Intro to Data Structures and Algorithms
+  description: A focused guide and practice for learning data structures and algorithms with zyBooks.
+  authors:
+    - name: Dr. Jim Ashe
+  github: https://github.com/ashejim/DSA_intro
+  license: CC-BY-4.0
+  toc:
+    - file: book/index.md
+    - file: book/start_here.md
+    - title: Units
+      children:
+        - file: book/units/unit01_control.md
+          children:
+            - file: book/practice/symbols.md
+            - file: book/practice/branches_loops.md
+            - file: book/practice/loop_counting.md
+        - file: book/units/unit02_data_types.md
+          children:
+            - file: book/practice/python_collections.md
+            - file: book/practice/collection_results.md
+        - file: book/units/unit03_adts.md
+          children:
+            - file: book/practice/stacks_queues.md
+        - file: book/units/unit04_data_structures.md
+          children:
+            - file: book/practice/heaps_trees.md
+        - file: book/units/unit05_applying.md
+          children:
+            - file: book/practice/lists.md
+        - file: book/units/unit06_fundamentals.md
+          children:
+            - file: book/practice/strategies.md
+            - file: book/practice/bigo_rules.md
+            - file: book/practice/reading_code.md
+            - file: book/practice/recursion.md
+            - file: book/practice/recurrences.md
+        - file: book/units/unit07_logic.md
+          children:
+            - file: book/practice/queues_hashing.md
+        - file: book/units/unit08_efficiency.md
+          children:
+            - file: book/practice/sorting.md
+        - file: book/units/unit09_uses.md
+          children:
+            - file: book/practice/counting_compression.md
+    - file: book/terms.md
+    - file: book/resources.md
+site:
+  template: book-theme
+  options:
+    logo: book/images/logo_tsp.png
+    favicon: book/images/logo_tsp.png
+  actions:
+    - title: Report a problem
+      url: https://github.com/ashejim/DSA_intro/issues/new

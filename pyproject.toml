@@ -1,0 +1,12 @@
+[project]
+name = "dsa-intro-site"
+version = "0.0.0"
+description = "Build environment for the Intro to Data Structures and Algorithms site (Jupyter Book 2 / MyST)."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "ghp-import>=2.1",
+    "jupyter-book>=2",
+]
+
+[tool.uv]
+package = false

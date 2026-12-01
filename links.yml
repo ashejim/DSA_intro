@@ -1,0 +1,17 @@
+# Link dictionary. Define each link ONCE here; use {{ name }} in any page under src/.
+# tools/render.py fills them in (src/ -> book/) before every build and stops on an
+# unknown name. A value can be a whole Markdown link or a bare URL (for building
+# links like [text]({{ issues_new_url }}?title=...)).
+# Use absolute https URLs: pages sit at different folder depths.
+
+## This site
+repo: "[repository](https://github.com/ashejim/DSA_intro)"
+repo_url: "https://github.com/ashejim/DSA_intro"
+issues: "[open an issue](https://github.com/ashejim/DSA_intro/issues/new)"
+issues_new_url: "https://github.com/ashejim/DSA_intro/issues/new"
+pull_request_help: "[how to submit a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)"
+
+## Coming soon (fill in when ready, then use the name in a page)
+# appointments: "[schedule an appointment](https://...)"
+# bigo_intro_video: '<iframe src="https://..." ...></iframe>'
+# oa_guide: "[How to take the objective assessment](https://...)"
