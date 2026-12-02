@@ -15,8 +15,8 @@ These are words you'll meet in this course's questions. For most of them you onl
 2. If there's a "Don't confuse with" entry, say how the two differ.
 3. Count a term as done only when you can do both without looking. Come back to the others.
 
-:::{note} Coming soon
-A **Memorize** section (the Big-O of each sorting algorithm and of common operations) and a printable version of this page.
+:::{tip} Memorize these
+The Big-O facts and Python rules worth knowing cold (every sort, searching, Python operations, ADT costs, heap indices, precedence) are in [Memorize these](#memorize) at the bottom of this page.
 :::
 
 ## Algorithms and how they're designed
@@ -174,3 +174,62 @@ A **Memorize** section (the Big-O of each sorting algorithm and of common operat
 | **Dictionary-based compression** | Replaces repeated phrases with short references to a dictionary of phrases. | Huffman coding (codes single characters) |
 | **ASCII, hexadecimal** | A standard numeric code for characters / base-16 numbers (0–9, A–F). |  |
 | **Metadata** | Data about data, such as a file's size or date. |  |
+
+(memorize)=
+## Memorize these
+
+Facts worth knowing cold. Cover the right-hand columns and say each one before you look.
+
+### Growth order, slowest-growing first
+
+- $\mathcal{O}(1) < \mathcal{O}(\log N) < \mathcal{O}(N) < \mathcal{O}(N \log N) < \mathcal{O}(N^2) < \mathcal{O}(N^3) < \mathcal{O}(2^N) < \mathcal{O}(N!)$
+
+### Sorting algorithms
+
+| Algorithm | Best | Average | Worst | Remember |
+|---|---|---|---|---|
+| Selection sort | $\mathcal{O}(N^2)$ | $\mathcal{O}(N^2)$ | $\mathcal{O}(N^2)$ | Finds the smallest remaining item on each pass |
+| Bubble sort | $\mathcal{O}(N^2)$; $\mathcal{O}(N)$ with an early-exit check | $\mathcal{O}(N^2)$ | $\mathcal{O}(N^2)$ | Swaps out-of-order neighbours; with an early exit, a sorted list takes one pass |
+| Insertion sort | $\mathcal{O}(N)$ | $\mathcal{O}(N^2)$ | $\mathcal{O}(N^2)$ | Fast on nearly sorted lists |
+| Shell sort | depends on the gaps | depends on the gaps | about $\mathcal{O}(N^{1.5})$ with gaps $2^k - 1$ | Insertion sort on interleaved lists |
+| Merge sort | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N \log N)$ | Every case; needs $\mathcal{O}(N)$ extra space |
+| Heapsort | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N \log N)$ | Builds a max-heap first |
+| Quicksort | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N^2)$ | Worst case when the pivot splits the list badly every time |
+| Counting sort | $\mathcal{O}(N + k)$ | $\mathcal{O}(N + k)$ | $\mathcal{O}(N + k)$ | $k$ = the range of values; needs it in advance |
+| Radix sort | $\mathcal{O}(N \cdot d)$ | $\mathcal{O}(N \cdot d)$ | $\mathcal{O}(N \cdot d)$ | $d$ = number of digits; about $\mathcal{O}(N)$ for a fixed number of digits; no comparisons |
+| Bucket sort | $\mathcal{O}(N + k)$ | $\mathcal{O}(N + k)$ | $\mathcal{O}(N^2)$ | Average case assumes evenly spread values |
+
+### Searching
+
+| Search | Big-O | Needs |
+|---|---|---|
+| Linear search | $\mathcal{O}(N)$ | Any list |
+| Binary search | $\mathcal{O}(\log N)$ | A sorted list. About $\log_2 N$ comparisons: about 20 for 1,000,000 items |
+
+### Python operations
+
+| Operation | Big-O |
+|---|---|
+| `a[i]`, `len(a)` | $\mathcal{O}(1)$ |
+| `a.append(x)`, `a.pop()` | $\mathcal{O}(1)$ (amortized) |
+| `a.insert(i, x)`, `a.pop(0)`, `a.remove(x)`, `x in a` | $\mathcal{O}(N)$ |
+| dict or set: `x in d`, insert, remove | $\mathcal{O}(1)$ average; $\mathcal{O}(N)$ worst |
+| `collections.deque`: add or remove at either end | $\mathcal{O}(1)$ |
+
+### Abstract data types by implementation
+
+| ADT and implementation | Big-O |
+|---|---|
+| Stack on a Python list (push = `append`, pop = `pop()`) | $\mathcal{O}(1)$ (amortized) |
+| Queue on a linked list or circular array | $\mathcal{O}(1)$ enqueue and dequeue |
+| Queue on a Python list using `pop(0)` | $\mathcal{O}(N)$ dequeue |
+| Priority queue on a heap | $\mathcal{O}(\log N)$ insert and remove; $\mathcal{O}(1)$ peek |
+| Binary search tree | $\mathcal{O}(\log N)$ search and insert if balanced; $\mathcal{O}(N)$ worst |
+| Hash table | $\mathcal{O}(1)$ average search, insert, remove; $\mathcal{O}(N)$ worst |
+
+### Rules worth knowing cold
+
+- Heap stored in a list, counting from 0: the children of index `i` are at `2*i + 1` and `2*i + 2`; its parent is at `(i - 1) // 2`.
+- Python precedence, highest first: `**`, then unary `-`, then `* / // %`, then `+ -`, then comparisons (`< <= > >= == != in is`), then `not`, then `and`, then `or`.
+- `**` groups right to left: `2 ** 3 ** 2` is 512, and `-2 ** 2` is -4.
+- Ranges: `range(a, b)` gives `b - a` values, from `a` to `b - 1`; it never includes `b`. `range(n)` gives `n` values, 0 to `n - 1`.
