@@ -33,11 +33,7 @@ Outside readings linked from inside the zyBook (they define terms the zyBook its
 
 ## 2. Terms to know
 
-Check yourself on this unit's terms on the [Terms to know](../terms.md) page.
-
-:::{note} Coming soon
-A short **terms check** quiz for this unit (recognize the term, tell it apart from its neighbor, and the facts worth memorizing).
-:::
+**[Practice this unit's terms](../practice/terms_unit06.md)**: flashcards, a name-the-term quiz, and a tell-them-apart drill for terms that are easy to mix up. The full list is on the [Terms to know](../terms.md) page.
 
 ## 3. Practice
 

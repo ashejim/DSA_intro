@@ -10,6 +10,7 @@ project:
   toc:
     - file: book/index.md
     - file: book/start_here.md
+    - file: book/study_guide.md
     - title: Units
       children:
         - file: book/units/unit01_control.md
@@ -32,6 +33,7 @@ project:
             - file: book/practice/lists.md
         - file: book/units/unit06_fundamentals.md
           children:
+            - file: book/practice/terms_unit06.md
             - file: book/practice/strategies.md
             - file: book/practice/bigo_rules.md
             - file: book/practice/reading_code.md

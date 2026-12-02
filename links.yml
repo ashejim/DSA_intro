@@ -11,6 +11,9 @@ issues: "[open an issue](https://github.com/ashejim/DSA_intro/issues/new)"
 issues_new_url: "https://github.com/ashejim/DSA_intro/issues/new"
 pull_request_help: "[how to submit a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)"
 
+## Emails (no recipient: students add their own instructor's address)
+alt_prea_mailto: "mailto:?subject=Request%3A%20alternative%20pre-assessment%20%28Data%20Structures%20and%20Algorithms%29&body=Hello%2C%0A%0AI%27ve%20worked%20through%20the%20study%20guide%20and%20would%20like%20the%20alternative%20pre-assessment%20as%20my%20readiness%20check%20before%20I%20schedule%20the%20objective%20assessment.%0A%0AMy%20first%20pre-assessment%20score%20was%3A%20%0A%0AThank%20you%2C%0A"
+
 ## Coming soon (fill in when ready, then use the name in a page)
 # appointments: "[schedule an appointment](https://...)"
 # bigo_intro_video: '<iframe src="https://..." ...></iframe>'

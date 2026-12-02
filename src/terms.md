@@ -44,21 +44,21 @@ A **Memorize** section (the Big-O of each sorting algorithm and of common operat
 
 | Term | What it means | Don't confuse with |
 |---|---|---|
-| **Runtime (time) complexity** | How the number of operations grows as the input size N grows; written T(N). | Actual time in seconds (depends on the computer) |
-| **Space complexity** | How much memory the algorithm uses as N grows. | Auxiliary space |
+| **Runtime (time) complexity** | How the number of operations grows as the input size $N$ grows; written $T(N)$. | Actual time in seconds (depends on the computer) |
+| **Space complexity** | How much memory the algorithm uses as $N$ grows. | Auxiliary space |
 | **Auxiliary space** | Extra memory beyond the input itself, such as a new list the function builds. | Space complexity (which counts the input too) |
-| **Constant-time operation** | A step whose cost doesn't depend on N: arithmetic, assignment, comparison, reading list[i]. |  |
-| **Big-O notation** | An upper bound on how fast the work grows with N. Keep the fastest-growing term and drop constant factors: 3N² + 5N → O(N²). | Exact operation count |
+| **Constant-time operation** | A step whose cost doesn't depend on $N$: arithmetic, assignment, comparison, reading `list[i]`. |  |
+| **Big-O notation** | An upper bound on how fast the work grows with $N$. Keep the fastest-growing term and drop constant factors: $3N^2 + 5N \to \mathcal{O}(N^2)$. | Exact operation count |
 | **Upper bound** | A limit the runtime never grows faster than. Big-O describes an upper bound. |  |
-| **Best case / worst case / average case** | The fewest steps for any input of size N / the most steps / the typical number. | Big-O itself (you can give a Big-O for each case) |
-| **O(1), constant** | Same work whatever N is. |  |
-| **O(log N), logarithmic** | The problem is halved (or the counter doubled) each step. Example: binary search. | O(N) |
-| **O(N), linear** | Work grows in step with N: one pass over the input. |  |
-| **O(N log N), linearithmic (log-linear)** | N times log N. Example: merge sort; a loop over N with a halving loop inside. | O(N²) |
-| **O(N²), quadratic; O(N³), cubic** | Two (or three) nested loops over the input. |  |
-| **O(2ᴺ), exponential; O(N!), factorial** | Work doubles with each extra item / tries every ordering. Only usable for tiny N. |  |
-| **Growth order** | 1 < log N < N < N log N < N² < N³ < 2ᴺ < N! |  |
-| **Recurrence relation** | A formula that defines a value using the same formula on a smaller input, such as T(N) = T(N − 1) + 1. | An ordinary formula |
+| **Best case / worst case / average case** | The fewest steps for any input of size $N$ / the most steps / the typical number. | Big-O itself (you can give a Big-O for each case) |
+| **$\mathcal{O}(1)$, constant** | Same work whatever $N$ is. |  |
+| **$\mathcal{O}(\log N)$, logarithmic** | The problem is halved (or the counter doubled) each step. Example: binary search. | $\mathcal{O}(N)$ |
+| **$\mathcal{O}(N)$, linear** | Work grows in step with $N$: one pass over the input. |  |
+| **$\mathcal{O}(N \log N)$, linearithmic (log-linear)** | $N$ times $\log N$. Example: merge sort; a loop over $N$ with a halving loop inside. | $\mathcal{O}(N^2)$ |
+| **$\mathcal{O}(N^2)$, quadratic; $\mathcal{O}(N^3)$, cubic** | Two (or three) nested loops over the input. |  |
+| **$\mathcal{O}(2^N)$, exponential; $\mathcal{O}(N!)$, factorial** | Work doubles with each extra item / tries every ordering. Only usable for tiny $N$. |  |
+| **Growth order** | $1 < \log N < N < N \log N < N^2 < N^3 < 2^N < N!$ |  |
+| **Recurrence relation** | A formula that defines a value using the same formula on a smaller input, such as $T(N) = T(N - 1) + 1$. | An ordinary formula |
 | **Recursion tree** | A picture of a recursive algorithm's calls, level by level, used to add up its work. |  |
 
 ## Recursion
@@ -69,7 +69,7 @@ A **Memorize** section (the Big-O of each sorting algorithm and of common operat
 | **Base case** | The case simple enough to answer directly, without another recursive call. Without one, recursion never stops. | Recursive case |
 | **Recursive case** | The case that calls the function again on a smaller input. | Base case |
 | **Subproblem** | A smaller instance of the same problem. |  |
-| **Fibonacci (recursive)** | Each term is the sum of the two before it: fib(n) = fib(n − 1) + fib(n − 2). |  |
+| **Fibonacci (recursive)** | Each term is the sum of the two before it: $\mathrm{fib}(n) = \mathrm{fib}(n-1) + \mathrm{fib}(n-2)$. |  |
 
 ## Python you need to read
 
@@ -143,7 +143,7 @@ A **Memorize** section (the Big-O of each sorting algorithm and of common operat
 | **Full / complete / balanced binary tree** | Every node has 0 or 2 children / every level filled except the last, which fills from the left / left and right heights stay close. | Each other |
 | **AVL tree** | A BST that rebalances itself after changes. |  |
 | **Max-heap / min-heap** | A complete binary tree where every node is ≥ its children (max) / ≤ its children (min). The root holds the largest / smallest. | BST |
-| **Hash table** | Stores items in an array of buckets; a hash function turns each key into a bucket index. Average insert and lookup O(1). |  |
+| **Hash table** | Stores items in an array of buckets; a hash function turns each key into a bucket index. Average insert and lookup $\mathcal{O}(1)$. |  |
 | **Hash function, bucket, key** | Maps a key to an index / one slot of the table / the value you look items up by. |  |
 | **Collision; chaining vs open addressing** | Two keys map to the same bucket / keep a list in each bucket vs probe for another empty bucket. |  |
 | **Binary space partitioning (BSP)** | Repeatedly splits space into two halves to organize objects, used in graphics and collision detection. | Binary search |
@@ -152,16 +152,16 @@ A **Memorize** section (the Big-O of each sorting algorithm and of common operat
 
 | Term | What it means | Don't confuse with |
 |---|---|---|
-| **Linear search** | Check items one by one. Works on any list; worst case N comparisons. | Binary search |
-| **Binary search** | On a sorted list, check the middle and discard half each step: O(log N). | Linear search |
-| **Bubble sort** | Repeatedly swap neighbours that are out of order; nested loops. O(N²). | Selection, insertion sort |
-| **Selection sort** | Repeatedly find the smallest remaining item and put it next. O(N²). |  |
-| **Insertion sort** | Take the next item and insert it into the sorted part. O(N²), fast on nearly sorted lists. |  |
+| **Linear search** | Check items one by one. Works on any list; worst case $N$ comparisons. | Binary search |
+| **Binary search** | On a sorted list, check the middle and discard half each step: $\mathcal{O}(\log N)$. | Linear search |
+| **Bubble sort** | Repeatedly swap neighbours that are out of order; nested loops. $\mathcal{O}(N^2)$. | Selection, insertion sort |
+| **Selection sort** | Repeatedly find the smallest remaining item and put it next. $\mathcal{O}(N^2)$. |  |
+| **Insertion sort** | Take the next item and insert it into the sorted part. $\mathcal{O}(N^2)$, fast on nearly sorted lists. |  |
 | **Shell sort** | Insertion sort on interleaved lists with shrinking gaps, finishing with gap 1. |  |
-| **Merge sort** | Split in half, sort each half, merge. O(N log N). | Quicksort |
-| **Quicksort: pivot, partition** | Choose a pivot, partition into a low part (≤ pivot) and a high part (≥ pivot), sort each. O(N log N) average, O(N²) worst. | Merge sort |
+| **Merge sort** | Split in half, sort each half, merge. $\mathcal{O}(N \log N)$. | Quicksort |
+| **Quicksort: pivot, partition** | Choose a pivot, partition into a low part (≤ pivot) and a high part (≥ pivot), sort each. $\mathcal{O}(N \log N)$ average, $\mathcal{O}(N^2)$ worst. | Merge sort |
 | **Quickselect** | Uses quicksort's partition to find the k-th smallest item without sorting everything. | Quicksort |
-| **Heapsort** | Build a max-heap, then repeatedly move the largest item to the end. O(N log N). |  |
+| **Heapsort** | Build a max-heap, then repeatedly move the largest item to the end. $\mathcal{O}(N \log N)$. |  |
 | **Counting sort, bucket sort, radix sort** | Count how often each value occurs (needs the range) / spread values into buckets and sort each / sort digit by digit. These don't compare items with each other. | Comparison sorts |
 | **Ascending / descending; sublist** | Smallest to largest / largest to smallest; part of a list. |  |
 

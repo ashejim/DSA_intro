@@ -26,8 +26,10 @@ It may have errors and needs improvement. If you spot a problem, please [open an
    it shows the same questions every time, so retakes mostly measure memory of those
    questions.
 5. **Check in with your instructor before you schedule the objective assessment,**
-   even if your pre-assessment score looks good. A short readiness check catches what
-   the pre-assessment misses.
+   even if your pre-assessment score looks good. [Ask for the **alternative
+   pre-assessment**]({{ alt_prea_mailto }}) (opens an email; add your instructor's
+   address), a second version with new questions. Because you haven't seen its
+   questions, it shows whether you're ready, not whether you remember the first one.
 
 ## The level you're aiming for
 
