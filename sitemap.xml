@@ -8,6 +8,9 @@
     <loc>http://pre.render/start-here</loc>
   </url>
   <url>
+    <loc>http://pre.render/study-guide</loc>
+  </url>
+  <url>
     <loc>http://pre.render/unit01-control</loc>
   </url>
   <url>
@@ -48,6 +51,9 @@
   </url>
   <url>
     <loc>http://pre.render/unit06-fundamentals</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/terms-unit06</loc>
   </url>
   <url>
     <loc>http://pre.render/strategies</loc>
